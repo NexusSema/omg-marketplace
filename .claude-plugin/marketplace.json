@@ -17,5 +17,14 @@
     "author": { "name": "Hieutran" },
     "source": "./plugins/scrum-master",
     "category": "development"
+  }, {
+    "name": "claude-remote-mcp",
+    "description": "Remote MCP integration for Claude Code",
+    "author": { "name": "Hieutran" },
+    "source": {
+      "source": "github",
+      "repo": "hieutrtr/claude-remote-mcp"
+    },
+    "category": "development"
   }]
 }
