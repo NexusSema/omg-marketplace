@@ -19,8 +19,9 @@
     "category": "development"
   }, {
     "name": "claude-remote-mcp",
-    "description": "Remote MCP integration for Claude Code",
-    "author": { "name": "Hieutran" },
+    "description": "Spawn and manage Claude Remote Control sessions from inside a Claude Code session.",
+    "version": "0.1.0",
+    "author": { "name": "hieutrtr" },
     "source": {
       "source": "github",
       "repo": "hieutrtr/claude-remote-mcp"
